@@ -1,0 +1,13 @@
+{
+  "name": "stride-fitness-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive fitness planning app with a lightweight Node.js backend.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
